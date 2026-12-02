@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mancini — DJ | Site Oficial</title>
+  <meta name="description" content="Site oficial do DJ Mancini. Todos os estilos, para clubes, baladas e eventos. Sets, agenda e booking.">
+  <meta name="theme-color" content="#0b0b0b">
+  <meta property="og:title" content="Mancini — DJ">
+  <meta property="og:description" content="Todos os estilos. Qualquer pista.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/og.jpg">
+  <link rel="icon" href="assets/svg/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Afacad:wght@400;600;700&family=Anton&family=Carattere&family=Manrope:wght@500&family=Space+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"MusicGroup","name":"Mancini","url":"./"}
+  </script>
+</head>
+<body class="is-loading" id="top">
+  <a class="skip" href="#main">Pular para o conteúdo</a>
+
+  <!-- PRELOADER: o logo sai do centro e voa até a navbar -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__bg"></div>
+    <div class="preloader__logo" id="preLogo"><span class="logo"></span></div>
+    <div class="preloader__count" id="preCount">0</div>
+    <div class="preloader__bar" id="preBar"></div>
+  </div>
+
+  <div data-mc="header"></div>
+
+  <main id="main">
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="hero" aria-label="Mancini">
+      <div class="hero__media" id="heroMedia">
+        <!-- Troque pelos seus vídeos. Sem arquivo, aparece o fundo animado. -->
+        <video id="heroVideo" autoplay muted loop playsinline preload="auto" poster="assets/video/hero-poster.jpg" onerror="this.remove()">
+          <source src="assets/video/hero-mobile.mp4" type="video/mp4" media="(max-width: 900px)">
+          <source src="assets/video/hero.mp4" type="video/mp4">
+        </video>
+      </div>
+      <h1 class="hero__name"><span class="sr-only">Mancini</span><span class="line"><span><span class="logo"></span></span></span></h1>
+      <p class="hero__side hero__side--l" data-split data-i18n="hero.left">Mancini — DJ</p>
+      <p class="hero__side hero__side--r" data-split data-i18n="hero.right">Todos os estilos. Qualquer pista.</p>
+      <div class="hero__scroll" aria-hidden="true"><span data-i18n="hero.scroll">Role</span></div>
+    </section>
+
+    <!-- ================= SOBRE ================= -->
+    <section class="about" id="sobre" aria-labelledby="aboutTitle">
+      <div class="about__img ph" data-parallax="-12"><img src="assets/img/about.jpg" alt="Mancini tocando" loading="lazy" onerror="this.remove()"></div>
+      <p class="about__kicker" data-reveal data-i18n="about.kicker">Sobre Mancini</p>
+      <h2 class="about__title" id="aboutTitle" data-split data-i18n="about.title">Desde sempre apaixonado pela música.</h2>
+      <div class="about__cols" data-words-group>
+        <p data-words data-i18n="about.p1"></p>
+        <p data-words data-i18n="about.p2"></p>
+        <p data-words data-i18n="about.p3"></p>
+      </div>
+    </section>
+
+    <!-- ================= DESTAQUE / PRÓXIMO LANÇAMENTO ================= -->
+    <section class="latest" id="musica" aria-labelledby="latestTitle">
+      <div class="latest__layer ph ph--red" data-depth="bg"></div>
+      <h2 class="latest__title" id="latestTitle"><span class="line"><span data-latest="l1">My</span></span><span class="line"><span data-latest="l2">Escape</span></span><span class="line"><span data-latest="l3">Room</span></span></h2>
+      <!-- Recorte (fundo transparente): o título "passa por trás" -->
+      <div class="latest__layer latest__layer--cut" data-depth="fg" aria-hidden="true"><img src="assets/img/latest-cutout.webp" alt="" width="903" height="1600" loading="lazy" onerror="this.remove()"></div>
+      <p class="latest__label latest__label--l" data-reveal data-i18n="latest.label">Próximo lançamento</p>
+      <p class="latest__label latest__label--r" data-reveal data-latest="meta">Mancini · M.E.R</p>
+      <button class="btn-play" data-play-latest aria-label="Play">
+        <span class="btn-play__txt" data-i18n="latest.play">Play</span>
+        <span class="btn-play__ic" aria-hidden="true"><svg viewBox="0 0 54 54"><circle cx="27" cy="27" r="27"/><path d="M22 17l15 10-15 10z"/></svg></span>
+      </button>
+    </section>
+
+    <!-- ================= TODOS LANÇAMENTOS ================= -->
+    <section class="releases" id="lancamentos" aria-labelledby="relTitle">
+      <h2 class="releases__title" id="relTitle" data-split data-i18n-html="releases.title">Todos<br>lançamentos</h2>
+      <div class="rel" data-releases data-limit="5">
+        <div class="rel__bar">
+          <div class="rel__tabs" role="tablist">
+            <button class="rel__tab is-active" role="tab" aria-selected="true" data-tab="tracks" data-i18n="releases.all">Músicas e sets</button>
+            <button class="rel__tab" role="tab" aria-selected="false" data-tab="sets" data-i18n="releases.sets">Sets em vídeo</button>
+          </div>
+          <div class="year">
+            <button class="year__btn" aria-haspopup="listbox" aria-expanded="false">
+              <span class="year__val">Todos</span>
+              <span class="year__ic" aria-hidden="true">↓</span>
+            </button>
+            <div class="year__list" role="listbox"></div>
+          </div>
+        </div>
+        <ul class="rel__list" role="tabpanel" aria-live="polite"></ul>
+      </div>
+    </section>
+
+    <!-- ================= DISCOGRAFIA: carrossel curvo 3D ================= -->
+    <section class="covers" id="discografia" aria-labelledby="coversTitle">
+      <div class="covers__head">
+        <div><p class="covers__kicker" data-i18n="covers.kicker">Discografia</p><h2 class="covers__title" id="coversTitle" data-i18n="covers.title">Arraste para explorar</h2></div>
+        <p class="covers__hint" data-i18n="covers.hint">Arraste · Role · Clique para tocar</p>
+      </div>
+      <div class="covers__stage" data-covers tabindex="0"><div class="covers__track"></div></div>
+      <p class="covers__now" aria-live="polite"></p>
+    </section>
+
+    <!-- ================= AGENDA ================= -->
+    <section class="tour" id="agenda" aria-labelledby="tourTitle">
+      <div class="tour__pin" id="tourPin">
+        <div class="tour__top"><p class="tour__dates" data-i18n="tour.dates">Próximas datas</p><p class="tour__live" data-i18n="tour.live">Vem pra pista.</p></div>
+        <h2 class="tour__word" id="tourTitle"><span data-i18n="tour.title">Agenda</span></h2>
+        <div class="tour__photo" id="tourPhoto"><div class="tour__photo-in ph ph--red"><img src="assets/img/tour.jpg" alt="Mancini nos decks" loading="lazy" onerror="this.remove()"></div></div>
+      </div>
+      <div class="tour__table" data-tour></div>
+    </section>
+
+    <!-- ================= AO VIVO ================= -->
+    <section class="lives" id="ao-vivo" aria-labelledby="livesTitle">
+      <h2 class="lives__title" id="livesTitle" data-split data-i18n="lives.title">Ao vivo</h2>
+      <div class="lives__row" data-lives></div>
+    </section>
+
+    <!-- ================= CONTATO ================= -->
+    <section class="contact" id="contato" aria-labelledby="contactTitle">
+      <h2 class="contact__title" id="contactTitle" aria-label="Booking">
+        <span class="contact__w" data-chars>Book</span><span class="contact__w"><span class="ch script">i</span><span class="ch">ng</span></span>
+      </h2>
+      <div class="contact__intro">
+        <div class="contact__photo ph ph--red" data-reveal-img><img src="assets/img/contact.jpg" alt="Mancini" loading="lazy" onerror="this.remove()"></div>
+        <p class="contact__text" data-words data-i18n="contact.text"></p>
+      </div>
+      <div class="contact__body">
+        <h3 class="contact__formtitle" data-split data-i18n="form.title">Mande sua mensagem</h3>
+        <div class="contact__grid">
+          <div class="contact__mails" data-mails></div>
+          <form class="form" data-form novalidate>
+            <label class="field"><span class="sr-only" data-i18n="form.name"></span><input name="name" type="text" autocomplete="name" required data-i18n-ph="form.name"><span class="field__err"></span></label>
+            <label class="field"><span class="sr-only" data-i18n="form.email"></span><input name="email" type="text" inputmode="email" autocomplete="email" required data-contact data-i18n-ph="form.email"><span class="field__err"></span></label>
+            <label class="field"><span class="sr-only" data-i18n="form.subject"></span><input name="subject" type="text" required data-i18n-ph="form.subject"><span class="field__err"></span></label>
+            <label class="field field--area"><span class="sr-only" data-i18n="form.message"></span><textarea name="message" required data-i18n-ph="form.message"></textarea><span class="field__err"></span></label>
+            <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <div class="form__foot">
+              <p class="form__status" role="status" aria-live="polite"></p>
+              <button class="btn" type="submit"><span class="btn__txt" data-i18n="form.send">Enviar no WhatsApp</span><span class="btn__ic" aria-hidden="true">↗</span></button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div data-mc="footer"></div>
+  <div class="hover-cover" id="hoverCover" aria-hidden="true"><img alt=""></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/player.js"></script>
+  <script src="js/sections.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
