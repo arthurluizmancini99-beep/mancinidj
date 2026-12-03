@@ -54,8 +54,8 @@ window.MC_DATA = {
   /* Agenda — `link` = página de ingressos; `private: true` = evento fechado (sem link) */
   tour: [
     { date: '05.12.26', event: 'Farrazinha', city: 'Guaxupé, MG', link: '' },
-    { date: '11.12.26', event: 'Confraternização', city: 'Guaxupé, MG', private: true },
-    { date: '19.12.26', event: 'Evento privado', city: 'Uberlândia, MG', private: true }
+    { date: '11.12.26', event: 'Roça Grill', city: 'Guaxupé, MG', private: true },
+    { date: '18.12.26', event: 'Evento privado', city: 'Uberlândia, MG', private: true }
   ],
 
   /* Capa: própria > thumbnail do YouTube > capa gerada */
