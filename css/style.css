@@ -287,6 +287,7 @@ html:not(.js) .preloader { display: none; }
 .tour__dates { display: flex; align-items: center; gap: 8px; font: 700 max(13px, calc(var(--u) * 21))/1 var(--f-display); text-transform: uppercase; }
 .tour__dates::before { content: ''; width: max(10px, calc(var(--u) * 17)); aspect-ratio: 1; background: var(--accent); }
 .tour__live { font: 600 max(12px, calc(var(--u) * 17))/1 var(--f-display); }
+.tour__logo { width: max(96px, calc(var(--u) * 170)); color: var(--black); }
 .tour__word { position: absolute; left: var(--gutter); top: calc(var(--u) * 223); width: calc(var(--u) * 290); height: calc(var(--u) * 800); display: flex; align-items: center; justify-content: center; overflow: hidden; }
 .tour__word span { display: block; font: 400 calc(var(--u) * 300)/.8 var(--f-cond); transform: rotate(-90deg); white-space: nowrap; text-transform: uppercase; }
 .tour__photo { position: absolute; left: calc(var(--u) * 578); top: calc(var(--u) * 146); width: calc(var(--u) * 764); height: calc(var(--u) * 955); z-index: 2; transform-origin: center; }
