@@ -221,7 +221,7 @@
       root.innerHTML = `
         <div class="tr tr--head" role="row"><span>${t('tour.date')}</span><span>${t('tour.event')}</span><span class="tr__city">${t('tour.city')}</span><span></span></div>
         ${D.tour.slice(0, limit).map((s) => {
-          if (s.private) return `<div class="tr tr--row is-private" role="row"><span>${esc(s.date)}</span><span class="tr__ev">${esc(s.event)}</span><span class="tr__city">${esc(s.city)}</span><span class="tr__tix">${t('tour.private')}</span></div>`;
+          if (s.private || s.tba) return `<div class="tr tr--row is-private" role="row"><span>${esc(s.date)}</span><span class="tr__ev">${esc(s.event)}</span><span class="tr__city">${esc(s.city)}</span><span class="tr__tix">${t(s.tba ? 'tour.tba' : 'tour.private')}</span></div>`;
           const href = s.link || 'https://www.google.com/search?q=' + encodeURIComponent(`${s.event} ${s.city} ingressos`);
           return `<a class="tr tr--row" role="row" href="${esc(href)}" target="_blank" rel="noopener">
             <span>${esc(s.date)}</span><span class="tr__ev">${esc(s.event)}</span><span class="tr__city">${esc(s.city)}</span><span class="tr__tix">${t('tour.tickets')}</span></a>`;

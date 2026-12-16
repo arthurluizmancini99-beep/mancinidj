@@ -51,11 +51,13 @@ window.MC_DATA = {
     { video: 'assets/video/set-1.mp4', thumb: 'assets/img/set-1.jpg', title: 'Day Set', place: 'Local do evento', year: 2026 }
   ],
 
-  /* Agenda — `link` = página de ingressos; `private: true` = evento fechado (sem link) */
+  /* Agenda — `link` = página de ingressos; `private: true` = evento fechado (sem link); `tba: true` = "Em breve" (sem link) */
   tour: [
     { date: '05.12.26', event: 'Farrazinha', city: 'Guaxupé, MG', link: '' },
     { date: '11.12.26', event: 'Roça Grill', city: 'Guaxupé, MG', private: true },
-    { date: '18.12.26', event: 'Evento privado', city: 'Uberlândia, MG', private: true }
+    { date: '11.12.26', event: 'Triade Sunset', city: 'Guaxupé, MG', link: '' },
+    { date: '18.12.26', event: 'Evento privado', city: 'Uberlândia, MG', private: true },
+    { date: '26.12.26', event: 'A ser anunciado', city: 'Guaxupé, MG', tba: true }
   ],
 
   /* Capa: própria > thumbnail do YouTube > capa gerada */
