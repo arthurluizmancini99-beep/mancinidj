@@ -47,7 +47,7 @@ window.MC_DATA = {
   /* Sets em vídeo — aparecem em "Ao vivo" e na aba "Sets" (EDITAR nomes, locais e datas) */
   sets: [
     { video: 'assets/video/set-2.mp4', thumb: 'assets/img/set-2.jpg', title: 'Night Session', place: 'Local do evento', year: 2026 },
-    { video: 'assets/video/set-4.mp4', thumb: 'assets/img/set-4.jpg', title: 'Live no Deck', place: 'Local do evento', year: 2026 },
+    { video: 'assets/video/set-4.mp4', thumb: 'assets/img/set-4.jpg', title: 'Sunset', place: 'Local do evento', year: 2026 },
     { video: 'assets/video/set-1.mp4', thumb: 'assets/img/set-1.jpg', title: 'Day Set', place: 'Local do evento', year: 2026 }
   ],
 
